@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/eslamfifty40-byte/My-Numero-updates/releases/download/v1.3/My-Numero-v1.3.apk",
-  "notes": "الدخول بكود فقط"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/eslamfifty40-byte/My-Numero-updates/releases/download/v1.4/My-Numero-v1.4.apk",
+  "notes": "إصلاح مقاس الشاشة: لا شيء يختفي تحت شريط الحالة في أي شاشة، وإزالة شاشة الأيقونة نهائيًا — التطبيق يفتح مباشرة"
 }
